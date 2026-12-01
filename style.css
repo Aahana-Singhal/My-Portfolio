@@ -262,31 +262,35 @@ body {
    5. PROJECT CARDS
    HTML: <section class="cards"><div class="card">
    ========================================= */
-.cards {
-    display: flex;
-    padding: 15px;
-    border-radius: 20px 30px;
-    gap: 40px;
-}
-
-.card {
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-    background-color: gold;
-    padding: 30px;
-    align-items: stretch;
-    border-radius: 20px;
-    border: 1px solid rgb(0, 0, 0);
-    box-shadow: 0 4px 15px rgb(44, 1, 42);
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
-}
-
-/* Project card hover effect */
-.card:hover {
-    box-shadow: 0 4px 15px rgb(252, 252, 252);
-    transform: translateY(-10px);
-}
+/* Projects */
+.project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.project-card { background: var(--white); border: 1px solid var(--line); transition: transform .25s ease, box-shadow .25s ease; }
+.project-visual { height: 215px; position: relative; display: grid; place-items: center; overflow: hidden; }
+.visual-one { background: #d9ded3; }
+.visual-two { background: #e9dfcd; }
+.visual-three { background: #d9dce0; }
+.visual-label { position: absolute; top: 15px; left: 17px; font-size: 8px; letter-spacing: 1.5px; color: rgba(23,35,33,.65); font-weight: 700; }
+.browser-window { width: 65%; height: 125px; background: #fffefa; box-shadow: 0 13px 28px rgba(23,35,33,.12); padding: 10px; transform: rotate(-4deg); }
+.browser-dots { color: #bd9a57; font-size: 7px; letter-spacing: 2px; border-bottom: 1px solid #e9e6dd; padding-bottom: 7px; }
+.browser-lines { padding: 13px 5px 8px; }
+.browser-lines b, .browser-lines i { display: block; height: 5px; background: #293b35; width: 65%; margin-bottom: 6px; }
+.browser-lines i { width: 85%; height: 3px; background: #d7d5cb; }
+.browser-blocks { display: flex; gap: 6px; }
+.browser-blocks span { height: 27px; flex: 1; background: #e8dfca; }
+.book-art { width: 125px; height: 155px; background: #243b34; color: #f4ead4; display: flex; flex-direction: column; justify-content: center; padding: 18px; box-shadow: 10px 9px 0 #c2a77b; transform: rotate(5deg); }
+.book-art span { font: 700 19px/1.25 var(--serif); }
+.book-art i { color: #d9b56e; font-style: normal; margin-top: 10px; }
+.journal-art { width: 180px; height: 140px; background: #f7f4ec; padding: 18px; display: flex; flex-direction: column; box-shadow: 0 12px 25px rgba(23,35,33,.12); transform: rotate(-4deg); }
+.journal-art span { font: 700 29px var(--serif); color: #35463e; }
+.journal-art small { font-size: 7px; letter-spacing: 1.5px; color: var(--gold); margin-top: 4px; }
+.journal-art b { color: #758579; margin-top: 12px; letter-spacing: 4px; }
+.project-info { padding: 23px 23px 20px; }
+.project-info .project-type { margin-top: 0; margin-bottom: 8px; }
+.project-info h3 { font-size: 20px; }
+.project-bottom { border-top: 1px solid var(--line); margin-top: 19px; padding-top: 13px; display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 8px; letter-spacing: 1px; font-weight: 700; }
+.project-arrow { color: var(--gold); font-size: 18px; }
+.next-project-note { margin-top: 28px; color: var(--muted); font-size: 12px; text-align: center; }
+.next-project-note span { color: var(--gold); margin-right: 7px; }
 
 /* =========================================
    6. SKILLS SECTION
@@ -1463,5 +1467,133 @@ p {
 
     .hero-graphic {
         height: 210px;
+    }
+}
+
+/* =====================================================
+   12. FINAL NAVBAR ALIGNMENT FIX
+   Align navbar content with the 1120px page container.
+   All other sections and their styling remain unchanged.
+   ===================================================== */
+.navbar {
+    width: 100%;
+    min-height: 66px;
+    height: auto;
+    margin: 0;
+    padding: 0 max(24px, calc((100% - 1120px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-sizing: border-box;
+}
+
+.navbar-name {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    line-height: 1.2;
+}
+
+.navbar-links {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: clamp(12px, 1.6vw, 22px);
+    min-width: 0;
+}
+
+.navbar-links > a,
+.navbar-links > .dropdown,
+.navbar-links > .dropdown > .dropbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    min-height: 40px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.navbar-links > .dropdown {
+    position: relative;
+}
+
+.navbar-links > .connect-btn {
+    min-height: 40px;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.dropdown-content {
+    top: calc(100% + 2px);
+}
+
+/* Tablet: keep the logo and links centered in separate rows. */
+@media (min-width: 701px) and (max-width: 950px) {
+    .navbar {
+        padding: 10px 5%;
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 4px;
+    }
+
+    .navbar-name {
+        flex: 0 0 100%;
+        justify-content: center;
+    }
+
+    .navbar-links {
+        flex: 0 1 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+    }
+}
+
+/* Mobile: centered logo with evenly aligned navigation links. */
+@media (max-width: 700px) {
+    .navbar {
+        width: 100%;
+        min-height: 0;
+        padding: 14px 5%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .navbar-name {
+        justify-content: center;
+    }
+
+    .navbar-links {
+        width: 100%;
+        flex: 0 1 auto;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        column-gap: 15px;
+        row-gap: 4px;
+    }
+
+    .navbar-links > a,
+    .navbar-links > .dropdown,
+    .navbar-links > .dropdown > .dropbtn {
+        min-height: 34px;
+    }
+
+    .navbar-links > .connect-btn {
+        min-height: 34px;
+        padding: 0 12px;
+    }
+
+    .dropdown-content {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 100%;
     }
 }
