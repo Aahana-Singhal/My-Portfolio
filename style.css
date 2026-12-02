@@ -505,12 +505,12 @@ body {
 .school-facts span { color: var(--gold-light); font-size: 8px; letter-spacing: 1.2px; }
 .school-facts strong { font: 600 14px var(--serif); }
 .subject-panel { background: #21312b; padding: 28px 32px; border: 1px solid #3b4943; }
-.subject-panel .panel-label { color: var(--gold-light); }
+.subject-panel .panel-label { color: var(--gold); }
 .subject-row { display: grid; grid-template-columns: 30px 1fr 1fr; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid #3b4943; }
 .subject-row:last-child { border-bottom: 0; }
-.subject-row span { color: var(--gold-light); font-size: 10px; }
+.subject-row span { color: var(--gold); font-size: 12px; }
 .subject-row b { font: 600 14px var(--serif); }
-.subject-row small { color: #aab5ac; font-size: 10px; text-align: right; }
+.subject-row small { color: #aab5ac; font-size: 13px; text-align: right; }
 
 
 /* =========================================
