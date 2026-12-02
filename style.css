@@ -21,7 +21,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 95px; }
 body {
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--sans);
+  font-family: Georgia, serif;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
 }
@@ -41,7 +41,7 @@ body {
     margin: 0;
     background-color: #faf9f6;
     color: #202d3d;
-    font-family: Arial, sans-serif;
+    font-family: Georgia, serif;
 }
 
 /* =========================================
@@ -443,7 +443,7 @@ body {
 .marks-table { width: 100%; border-collapse: collapse; text-align: left; }
 .marks-table th { background: var(--ink); color: var(--paper); font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase; font-weight: 600; }
 .marks-table th, .marks-table td { padding: 15px 22px; border-bottom: 1px solid var(--line); }
-.marks-table td { font-size: 13px; }
+.marks-table td { font-size: 15px; }
 .marks-table td:nth-child(2) { color: var(--gold); font-weight: 700; }
 .marks-table tbody tr:last-child td { border-bottom: 0; }
 .marks-table tbody tr:hover { background: #f7f3e9; }
@@ -477,7 +477,7 @@ body {
 
 .academic-layout h2 em,
 .journey-layout h2 em,
-.contact-copy h2 em { color: #8178bd; }
+.contact-copy h2 em { color: #bda178; }
 .dark-copy { color: #68748a; }
 .school-facts { border-color: #dcddeb; }
 .school-facts span { color: #8178bd; }
@@ -1619,7 +1619,7 @@ p {
 .goal-quote span,
 .strip-inner,
 .panel-label,
-.marks-table th,
+
 .table-note,
 .hobby-item > span,
 .school-facts span,
@@ -1635,6 +1635,7 @@ p {
         font-size: 12px;
     }
 }
+.marks-table th{font-size: 16px;}
 
 /* Give each content section a consistent rhythm and keep anchor targets
    clear of the sticky navigation bar. */
@@ -1692,4 +1693,368 @@ html {
         align-items: flex-start;
         gap: 12px 20px;
     }
+}
+
+/* Color theme matched to the reference portfolio. */
+:root {
+    --ink: #172536;
+    --ink-soft: #243447;
+    --paper: #fbfaf7;
+    --paper-deep: #f0eef8;
+    --white: #ffffff;
+    --gold: #8a5b12;
+    --gold-light: #d8bd83;
+    --muted: #354253;
+    --line: #d7dce5;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+}
+
+.navbar {
+    background: rgba(251, 250, 247, .96);
+    border-bottom-color: rgba(40, 51, 74, .1);
+}
+
+.navbar-name,
+.navbar-links a,
+.dropdown-content,
+.dropdown-content a {
+    color: var(--ink);
+}
+
+.navbar-links a:hover,
+.navbar-name span,
+.panel-label,
+.eyebrow,
+.card-tag,
+.project-type,
+.project-arrow,
+.strip-inner i,
+.goal-list li::before,
+.school-facts span,
+.subject-row span,
+.achievement-symbol,
+.achievement-score,
+.hobby-icon,
+.contact-eyebrow,
+.contact-card-top {
+    color: var(--gold);
+}
+
+.dropdown-content {
+    background: var(--paper);
+    border-color: var(--line);
+}
+
+.dropdown-content a:hover {
+    background: var(--paper-deep);
+    color: var(--ink);
+}
+
+.hero-content,
+.hero h1,
+.hero h1 span,
+.hero-footer,
+.intro-text,
+.secondary-btn,
+.about-lead p,
+.skill-card p,
+.project-info > p:not(.project-type),
+.achievement-card p,
+.hobby-item p,
+.goal-list li,
+.goal-content > p,
+.dark-copy,
+.contact-copy p,
+.table-note {
+    color: var(--muted);
+}
+
+.hero h1,
+.section-heading h2,
+.academic-layout h2,
+.journey-layout h2,
+.contact-copy h2,
+.skill-card h3,
+.project-info h3,
+.achievement-card h3,
+.hobby-item h3,
+.value-item h3,
+.journey-list h3,
+.goal-content h3 {
+    color: var(--ink);
+}
+
+.hero h1 span,
+.section-heading h2 em,
+.academic-layout h2 em,
+.journey-layout h2 em,
+.contact-copy h2 em {
+    color: var(--gold);
+}
+
+.primary-btn {
+    background: #25364b;
+    color: #ffffff;
+}
+
+.primary-btn span {
+    color: #f0d9a7;
+}
+
+.primary-btn:hover {
+    background: #d9c69f;
+    color: var(--ink);
+}
+
+.secondary-btn {
+    border-bottom-color: #d7d2ee;
+}
+
+.secondary-btn span,
+.navbar-name span {
+    color: #80530d;
+}
+
+.hero-graphic {
+    background: linear-gradient(145deg, #eeedf8, #e5edf5);
+    border-color: #e2e0f1;
+    border-radius: 46% 46% 24px 24px;
+}
+
+.orbit {
+    border-color: rgba(129, 120, 189, .35);
+}
+
+.center-circle {
+    background: linear-gradient(145deg, #7770ae, #4e5d83);
+    box-shadow: 0 20px 50px rgba(72, 77, 125, .18);
+}
+
+.letter,
+.floating-label {
+    color: #45516b;
+}
+
+.letter {
+    color: #f5f2ff;
+}
+
+.circle-caption {
+    color: #e6e3ff;
+}
+
+.star {
+    color: #8f86c9;
+}
+
+.floating-label {
+    background: rgba(255, 255, 255, .94);
+    border: 1px solid #e5e2f2;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(55, 61, 91, .08);
+}
+
+.intro-strip {
+    background: #e8e4f2;
+    color: var(--ink);
+    border-block: 1px solid var(--line);
+}
+
+.section-soft,
+.contact {
+    background: #f0eef8;
+}
+
+.values-panel,
+.skill-card,
+.project-card,
+.achievement-card,
+.subject-panel,
+.contact-card {
+    background: var(--white);
+    border-color: #d7dce5;
+    box-shadow: 0 8px 24px rgba(53, 62, 91, .045);
+}
+
+.values-panel,
+.skill-card,
+.project-card,
+.achievement-card,
+.subject-panel,
+.contact-card {
+    border-radius: 12px;
+}
+
+.skill-icon {
+    background: #f0effa;
+    color: #8178bd;
+    border-radius: 11px;
+}
+
+.skill-card:hover,
+.project-card:hover {
+    box-shadow: 0 15px 35px rgba(72, 77, 125, .10);
+}
+
+.currently-learning span:not(.learning-label) {
+    background: var(--white);
+    border-color: #e1dff0;
+    color: #5f6686;
+}
+
+.visual-one { background: #e7edf5; }
+.visual-two { background: #f2eade; }
+.visual-three { background: #e9e8f5; }
+.visual-label { color: rgba(40, 51, 74, .75); }
+.browser-window,
+.journal-art { background: var(--white); }
+.browser-lines b { background: #65749a; }
+.browser-blocks span { background: #e8e5f7; }
+.book-art { background: #68779a; color: var(--white); box-shadow: 10px 9px 0 #d9d5eb; }
+.book-art i { color: #e5ddff; }
+.journal-art span { color: #58668a; }
+.journal-art small { color: #80530d; }
+.journal-art b { color: #8c9bb0; }
+.project-bottom { border-color: #ececf2; color: #3d4858; }
+
+.section-dark {
+    background: #f0eef8;
+    color: var(--ink);
+}
+
+.subject-row,
+.journey-list article,
+.value-item {
+    border-color: #e0e3ea;
+}
+
+.subject-row b,
+.subject-row small,
+.journey-list h3,
+.journey-list p,
+.school-facts strong {
+    color: var(--ink);
+}
+
+.marks-wrap {
+    background: var(--white);
+    border-color: var(--line);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(53, 62, 91, .035);
+}
+
+.marks-table th {
+    background: #e9e8f5;
+    color: #465271;
+}
+
+.marks-table td:nth-child(2) {
+    color: #80530d;
+}
+
+.marks-table td {
+    border-color: #ececf2;
+}
+
+.marks-table tbody tr:hover {
+    background: #f7f6fc;
+}
+
+.achievement-main,
+.goal-quote {
+    background: #e9e5f5;
+    color: var(--ink);
+    border: 1px solid #d7d0e9;
+}
+
+.achievement-main h3,
+.achievement-main p:not(.project-type),
+.goal-content h3 {
+    color: var(--ink);
+}
+
+.achievement-main .project-type,
+.achievement-symbol,
+.goal-quote span {
+    color: #80530d;
+}
+
+.achievement-score {
+    color: #80530d;
+}
+
+.achievement-score span {
+    color: var(--muted);
+}
+
+.hobby-grid,
+.hobby-item {
+    border-color: var(--line);
+}
+
+.hobby-item > span,
+.card-number {
+    color: #596273;
+}
+
+.goal-list li {
+    border-color: #e8e8ef;
+}
+
+.contact {
+    border-top: 1px solid #e5e3f1;
+}
+
+.contact-card input,
+.contact-card select,
+.contact-card textarea {
+    background: #fbfbfe;
+    border-color: #e3e3ee;
+    color: #34415c;
+}
+
+.contact-card input::placeholder,
+.contact-card textarea::placeholder {
+    color: #5d6878;
+    opacity: 1;
+}
+
+.contact-card input:focus,
+.contact-card select:focus,
+.contact-card textarea:focus {
+    border-color: #aaa3d5;
+    box-shadow: 0 0 0 3px rgba(129, 120, 189, .12);
+}
+
+.contact-card button {
+    background: #25364b;
+    color: #ffffff;
+}
+
+.contact-card button:hover {
+    background: #d9c69f;
+    color: var(--ink);
+}
+
+.site-footer {
+    background: #e8e4f2;
+    color: var(--ink);
+    border-top: 1px solid var(--line);
+}
+
+.footer-message,
+.copyright {
+    color: var(--muted);
+}
+
+.back-to-top {
+    color: #80530d;
+}
+
+.footer-line {
+    border-color: #cfd4df;
 }
