@@ -747,12 +747,17 @@ p {
 }
 
 /* Small labels should remain readable */
-.eyebrow,
 .panel-label,
 .card-tag,
 .project-type,
 .learning-label {
     font-size: 10px;
+    line-height: 1.5;
+}
+
+/* Small labels should remain readable */
+.eyebrow{
+    font-size: 16px;
     line-height: 1.5;
 }
 
@@ -1595,5 +1600,96 @@ p {
         left: 50%;
         transform: translateX(-50%);
         top: 100%;
+    }
+}
+
+/* Improve readability of small supporting text and labels. */
+.navbar-links a,
+.primary-btn,
+.secondary-btn,
+.hero-footer,
+.floating-label,
+.visual-label,
+.journal-art small,
+.project-bottom,
+.card-tag,
+.project-type,
+.learning-label,
+.currently-learning span:not(.learning-label),
+.goal-quote span,
+.strip-inner,
+.panel-label,
+.marks-table th,
+.table-note,
+.hobby-item > span,
+.school-facts span,
+.contact-eyebrow,
+.contact-card-top,
+.contact-note {
+    font-size: 12px;
+}
+
+@media (max-width: 700px) {
+    .navbar-links a,
+    .strip-inner {
+        font-size: 12px;
+    }
+}
+
+/* Give each content section a consistent rhythm and keep anchor targets
+   clear of the sticky navigation bar. */
+html {
+    scroll-padding-top: 90px;
+}
+
+.section {
+    padding-block: clamp(56px, 7vw, 88px);
+}
+
+@media (max-width: 700px) {
+    html {
+        scroll-padding-top: 120px;
+    }
+
+    .section {
+        padding-block: 54px;
+    }
+}
+
+/* Align the footer content with the same centered 1120px page width. */
+.site-footer {
+    width: 100%;
+    padding: 36px max(24px, calc((100% - 1120px) / 2));
+}
+
+.site-footer .top,
+.site-footer .footer-line,
+.site-footer .copyright {
+    width: min(1120px, 100%);
+    margin-inline: auto;
+}
+
+.site-footer .top {
+    gap: 20px;
+    padding-bottom: 22px;
+}
+
+.site-footer .footer-line {
+    border: 0;
+    border-top: 1px solid var(--line);
+}
+
+.site-footer .copyright {
+    margin-top: 16px;
+}
+
+@media (max-width: 700px) {
+    .site-footer {
+        padding: 28px 5%;
+    }
+
+    .site-footer .top {
+        align-items: flex-start;
+        gap: 12px 20px;
     }
 }
