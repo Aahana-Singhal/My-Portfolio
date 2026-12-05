@@ -277,7 +277,7 @@ body {
 .browser-lines i { width: 85%; height: 3px; background: #d7d5cb; }
 .browser-blocks { display: flex; gap: 6px; }
 .browser-blocks span { height: 27px; flex: 1; background: #e8dfca; }
-.book-art { width: 115px; height: 140px; background: #243b34; color: #f4ead4; display: flex; flex-direction: column; justify-content: center; padding: 18px; box-shadow: 10px 9px 0 #c2a77b; transform: rotate(5deg); }
+.book-art { width: 120px; height: 140px; background: #243b34; color: #f4ead4; display: flex; flex-direction: column; justify-content: center; padding: 18px; box-shadow: 10px 9px 0 #c2a77b; transform: rotate(5deg); }
 .book-art span { font: 700 19px/1.25 var(--serif); }
 .book-art i { color: #d9b56e; font-style: normal; margin-top: 10px; }
 .journal-art { width: 180px; height: 140px; background: #f7f4ec; padding: 18px; display: flex; flex-direction: column; box-shadow: 0 12px 25px rgba(23,35,33,.12); transform: rotate(-4deg); }
@@ -413,10 +413,10 @@ body {
 .goal-quote span { display: block; color: var(--gold-light); font: 600 10px var(--sans); letter-spacing: 1px; margin-top: 25px; }
 .goal-content h3 { font: 600 20px var(--serif); margin-bottom: 13px; }
 .goal-list { list-style: none; }
-.goal-list li { position: relative; padding: 9px 0 9px 23px; color: var(--muted); font-size: 12px; border-bottom: 1px solid var(--line); }
+.goal-list li { position: relative; padding: 9px 0 9px 23px; color: var(--muted); font-size: 14px; border-bottom: 1px solid var(--line); }
 .goal-list li::before { content: "✳"; position: absolute; left: 0; color: var(--gold); }
 .future-heading { margin-top: 27px; }
-.goal-content > p { color: var(--muted); font-size: 13px; }
+.goal-content p { color: var(--muted); font-size: 13px; }
 
 
 /* Intro ticker */
