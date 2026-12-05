@@ -277,7 +277,7 @@ body {
 .browser-lines i { width: 85%; height: 3px; background: #d7d5cb; }
 .browser-blocks { display: flex; gap: 6px; }
 .browser-blocks span { height: 27px; flex: 1; background: #e8dfca; }
-.book-art { width: 125px; height: 155px; background: #243b34; color: #f4ead4; display: flex; flex-direction: column; justify-content: center; padding: 18px; box-shadow: 10px 9px 0 #c2a77b; transform: rotate(5deg); }
+.book-art { width: 115px; height: 140px; background: #243b34; color: #f4ead4; display: flex; flex-direction: column; justify-content: center; padding: 18px; box-shadow: 10px 9px 0 #c2a77b; transform: rotate(5deg); }
 .book-art span { font: 700 19px/1.25 var(--serif); }
 .book-art i { color: #d9b56e; font-style: normal; margin-top: 10px; }
 .journal-art { width: 180px; height: 140px; background: #f7f4ec; padding: 18px; display: flex; flex-direction: column; box-shadow: 0 12px 25px rgba(23,35,33,.12); transform: rotate(-4deg); }
@@ -580,12 +580,14 @@ body {
     margin-bottom: 17px;
 }
 .contact-card-top span:last-child { font-size: 14px; }
-.contact-card form { display: flex; flex-direction: column; gap: 7px; }
+.contact-card form {
+    display: flex; flex-direction: column; gap: 7px; }
 .contact-card label {
     color: #34415c;
     font-size: 8px;
     font-weight: 700;
     margin-top: 2px;
+    
 }
 .contact-card input,
 .contact-card select,
@@ -1789,13 +1791,14 @@ body {
 }
 
 .hero h1 span,
-.section-heading h2 em,
+.section-heading h2 em{
+color:var(--gold);
+}
+
 .academic-layout h2 em,
 .journey-layout h2 em,
 .contact-copy h2 em {
-    color: var(--gold);
-}
-
+    color:#8178bd;}
 .primary-btn {
     background: #25364b;
     color: #ffffff;
