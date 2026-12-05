@@ -559,6 +559,11 @@ body {
     font: 700 75px/1 Georgia, serif;
     margin-top: 22px;
 }
+
+.contact-mark span {
+    color: #8178bd;
+}
+
 .contact-card {
     width: 100%;
     max-width: 500px;
@@ -1273,7 +1278,7 @@ p {
     }
 
     .site-footer {
-        padding: 24px 5%;
+        padding: 20px 5%;
     }
 }
 
@@ -2034,7 +2039,7 @@ color:var(--gold);
 }
 
 .contact-card button {
-    background: #25364b;
+    background: #8178bd;
     color: #ffffff;
 }
 
