@@ -12,8 +12,8 @@
   --gold-light: #e6d3a6;
   --muted: #737a72;
   --line: #dedbd0;
-  --serif: "Playfair Display", Georgia, serif;
-  --sans: "DM Sans", Arial, sans-serif;
+  --serif: "DM Sans", Arial, sans-serif;
+  --sans:"Playfair Display", Georgia, serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
